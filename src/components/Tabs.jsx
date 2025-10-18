@@ -1,3 +1,3 @@
-export default function Tabs({ children, buttons }) {
-  return <><menu>{buttons}</menu>{children}</>;
+export default function Tabs({ children, buttons, ButtonsContainer }) {
+  return <><ButtonsContainer>{buttons}</ButtonsContainer>{children}</>;
 }
